@@ -1,4 +1,4 @@
-# ¡Hola! soy Alberto 
+# ¡Hola!, soy Alberto 
 
 Estudiante de 1.º de Desarrollo de Aplicaciones Web (DAW) en Granada. Empecé a programar en septiembre de 2026. Antes trabajé 13 años: 10 con mi propio negocio y 3 como empleado en producción y calidad.
 
