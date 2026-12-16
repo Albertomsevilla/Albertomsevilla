@@ -7,7 +7,7 @@ Estudiante de 1.º de Desarrollo de Aplicaciones Web (DAW) en Granada. Empecé a
 ## Lo que estoy aprendiendo
 
 - **En clase:** HTML y CSS, JavaScript, Python
-- **Por mi cuenta:** Java (empiezo en diciembre de 2026)
+- **Por mi cuenta:** Java
 - **Herramientas:** Git y GitHub, Claude Code
 
 ## Proyectos
