@@ -4,12 +4,11 @@ Estudiante de 1.º de Desarrollo de Aplicaciones Web (DAW) en Granada. Empecé a
 
 🔎 Busco empresa para hacer las prácticas.
 
-## Con qué trabajo
+## Lo que estoy aprendiendo
 
-- **Lenguajes:** HTML y CSS, JavaScript, Python
+- **En clase:** HTML y CSS, JavaScript, Python
+- **Por mi cuenta:** Java (empiezo en diciembre de 2026)
 - **Herramientas:** Git y GitHub, Claude Code
-
-🌱 **Próximo paso:** aprender **Java** (empiezo en diciembre de 2026).
 
 ## Proyectos
 
